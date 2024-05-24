@@ -1,6 +1,7 @@
 Unity C# code conventions.
 All code should be in English. Always try to adhere to the [Single Responsibility Principle](https://en.wikipedia.org/wiki/Single_responsibility_principle) and make sure the code is [DRY (Don't Repeat Yourself)](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself). Also [Keep It Simple Stupid!](https://www.baeldung.com/cs/kiss-software-design-principle#:~:text=KISS%20stands%20for%20Keep%20It,complexity%20as%20much%20as%20possible.)
 ##  Casing
+
 ### camelCase
 
 Also known as camel caps, camel case is the practice of writing phrases without spaces or punctuation, separating words with a single capitalized letter. The very first letter is in lowercase.
